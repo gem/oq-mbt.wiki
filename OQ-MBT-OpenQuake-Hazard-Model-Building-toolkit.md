@@ -2,7 +2,7 @@ The OQ-MBT is a comprehensive software specifically designed for the constructio
 - The OpenQuake Hazard Modeller's Toolkit (oq-hmtk - see https://github.com/GEMScienceTools/hmtk) 
 - The OpenQuake Hazard Library (oq-hazardlib - see https://github.com/gem/oq-hazardlib)
 
-One of the primary goals of this software is to render the process adopted for building EOMs transparent and reproducible).
+One of the primary goals of this software is to render the process adopted for building EOMs transparent and reproducible). This tool is developed in collaboration with Y. Rong and H. Magistrale from FMGlobal (http://www.fmglobal.com/). 
 
 ## Resources
 
