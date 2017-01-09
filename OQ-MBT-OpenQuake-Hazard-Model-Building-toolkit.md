@@ -7,17 +7,15 @@ One of the primary goals of this software is to render the process adopted for b
 ## Resources
 
 ### Project parameters
-| Name | Description |
+| Key  | Description |
 |------|-------------|
 | catalogue_cutoff_depth | The maximum depth of earthquakes selected from the imported catalogue |
 | catalogue_cutoff_magnitude | The minimum magnitude of earthquakes selected from the imported catalogue |
 | mfd_binwidth | The width of the magnitude intervals used to discretise the magnitude-frequency distribution |
 
 ### Project external resources
-| Name | Description |
+| Key  | Description |
 |------|-------------|
 | area_source_shapefile | A shapefile containing a set of polygons (each one corresponding to an area source) |
 | earthquake_catalogue | A catalogue of earthquakes used for the characterisation of earthquake occurrence |
-
-
 
