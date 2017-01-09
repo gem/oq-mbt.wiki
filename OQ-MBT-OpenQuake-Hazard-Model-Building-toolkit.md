@@ -1,4 +1,3 @@
-# OQ-MBT OpenQuake Hazard Model Building toolkit website
 The OQ-MBT is a comprehensive software specifically designed for the construction of PSHA Earthquake Occurrence Models. 
 
 ## Resources
