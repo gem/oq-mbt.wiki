@@ -16,6 +16,7 @@ One of the primary goals of this software is to render the process adopted for b
 ### Project external resources
 | Key  | Description |
 |------|-------------|
+| shallow_fault_source_shapefile | A shapefile containing a set of lines (each one corresponding to the trace of a shallow fault source) |
 | area_source_shapefile | A shapefile containing a set of polygons (each one corresponding to an area source) |
 | earthquake_catalogue | A catalogue of earthquakes used for the characterisation of earthquake occurrence |
 
